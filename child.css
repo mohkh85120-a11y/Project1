@@ -1,0 +1,38 @@
+html{box-sizing: border-box;}
+.fofo{text-align: center;
+color: cadetblue;}
+
+.none,.zozo,.yoyo{position: relative;
+display: inline;
+bottom: 45px;
+right: 300px;}
+a{text-decoration: none;
+    margin-left: 30px;
+color: black;
+}
+a:hover{color: rgb(25, 137, 29);}
+.bobo{position: relative;
+display: inline;
+top: 35px;
+left: 204px;
+width: 200px;
+height: 25px;
+border-radius: 6px;}
+.qoqo{margin-right: 360px;
+width: 200px;
+height: 25px;
+border-radius: 6px;}
+.eoeo{position: relative;
+display: inline;
+left: 410px;
+top: 70px;
+width: 200px;
+height: 25px;
+color: white;
+background-color:blue;
+border-radius: 6px;}
+.jojo{text-align: center;
+position: relative;
+display: inline;
+top: 130px;
+left: 610px;}
